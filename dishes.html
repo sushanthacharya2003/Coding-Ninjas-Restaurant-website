@@ -1,43 +1,69 @@
 <!-- Kindly don't change the pre-written code -->
- <!---Add your code where specified-->
+<!---Add your code where specified-->
 
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Restaurant Website</title>
-</head>
-<body>
-    <!-- Navigation Menu (Accessible on all pages) -->
+  </head>
+  <body>
     <nav>
-        <!-- Add a welcome heading -->
-        <!-- Add links to Home, Dishes, and Contact Us pages -->
+      <h1>Welcome to our Restaurant!</h1>
+      <a href="home.html">Home</a>
+      <a href="dishes.html">Dishes</a>
+      <a href="contact.html">Contact Us</a>
     </nav>
 
     <section>
-        <h1>Our Chefs</h1>
-        <table style="border: 1px solid black;">
-            <tr>
-                <th style="border: 1px solid black; padding: 15px;">Chefs</th>
-                <th style="border: 1px solid black; padding: 15px;">Specialities</th>
-            </tr>
-            <!-- Chef details go here -->
-        </table>
+      <h1>Our Chefs</h1>
+      <table style="border: 1px solid black" cellpadding="10" cellspacing="0">
+        <tr>
+          <th style="border: 1px solid black; padding: 15px">Chefs</th>
+          <th style="border: 1px solid black; padding: 15px">Specialities</th>
+        </tr>
+        <tr >
+          <td style="border: 1px solid black; padding: 15px" rowspan="3">Chef Mario</td>
+            <td style="border: 1px solid black; padding: 15px">Italian</td></tr>
+          <tr><td style="border: 1px solid black; padding: 15px">French</td></tr>
+          <tr><td style="border: 1px solid black; padding: 15px">Chinese</td></tr>
+        </tr>
+        <tr>
+          <td style="border: 1px solid black; padding: 15px" rowspan="3">Chef John</td>
+          <td style="border: 1px solid black; padding: 15px">Thai</td></tr>
+          <tr><td style="border: 1px solid black; padding: 15px">Japanese</td></tr>
+          <tr><td style="border: 1px solid black; padding: 15px">Indian</td></tr>
+        </tr>
+      </table>
     </section>
 
     <h2>Our Dishes</h2>
-    <section style="display: flex; gap:10px" id="special-dishes">
-        <div id="dish-1" class="dish">
-            <h2> [Dish Name]</h2>
-            <img src="image url" alt="Dish 1">
-            <p>[Dish description goes here]</p>
-        </div>
-        <div id="dish-2" class="dish">
-            <h2> [Dish Name]</h2>
-            <img src="image url" alt="Dish 2" height="250px">
-            <p>[Dish description goes here]</p>
-        </div>
+    <section id="special-dishes">
+      <div id="dish-1" class="dish">
+        <h2>Butter Paneer Masala</h2>
+        <img
+          src="https://images.pexels.com/photos/461382/pexels-photo-461382.jpeg"
+          alt="Butter Paneer Masala"
+          height="250px"
+        />
+        <p>
+          A classic Indian dish with soft paneer cubes cooked in a rich, creamy
+          tomato-based gravy.
+        </p>
+      </div>
+      <div id="dish-2" class="dish">
+        <h2>Pasta</h2>
+        <img
+          src="https://images.pexels.com/photos/1437267/pexels-photo-1437267.jpeg"
+          alt="Pasta"
+          height="250px"
+        />
+        <p>
+          Traditional Italian pasta with a creamy tomato sauce and a sprinkle of
+          parmesan cheese.
+        </p>
+      </div>
     </section>
-</body>
+  </body>
 </html>
